@@ -1,6 +1,6 @@
 {
   "created_utc": "2026-11-09T14:37:34.958792+00:00",
-  "last_bar": "2026-11-27",
+  "last_bar": "2026-11-30",
   "accounts": {
     "Conservative": {
       "cash_gbp": 10000.0,
@@ -61,6 +61,10 @@
         },
         {
           "date": "2026-11-27",
+          "value_gbp": 10000.0
+        },
+        {
+          "date": "2026-11-30",
           "value_gbp": 10000.0
         }
       ],
@@ -127,23 +131,18 @@
         {
           "date": "2026-11-27",
           "value_gbp": 10000.0
+        },
+        {
+          "date": "2026-11-30",
+          "value_gbp": 10000.0
         }
       ],
       "pending": [],
       "halted_day": null
     },
     "Aggressive": {
-      "cash_gbp": 8813.178254431312,
-      "positions": {
-        "TLT": {
-          "qty": 19,
-          "entry": 62.45114450361519,
-          "entry_date": "2026-11-27",
-          "stop": 58.391820110880204,
-          "take": 71.81881617915747,
-          "entry_fee": 0.25
-        }
-      },
+      "cash_gbp": 9993.077763896341,
+      "positions": {},
       "trades": [
         {
           "date": "2026-11-27",
@@ -153,6 +152,15 @@
           "price_gbp": 62.45114,
           "fee_gbp": 0.25,
           "realized_pnl_gbp": null
+        },
+        {
+          "date": "2026-11-30",
+          "symbol": "TLT",
+          "side": "SELL",
+          "qty": 19,
+          "price_gbp": 62.11313,
+          "fee_gbp": 0.25,
+          "realized_pnl_gbp": -6.92
         }
       ],
       "equity": [
@@ -211,16 +219,15 @@
         {
           "date": "2026-11-27",
           "value_gbp": 9991.24
-        }
-      ],
-      "pending": [
+        },
         {
-          "side": "sell",
-          "symbol": "TLT"
+          "date": "2026-11-30",
+          "value_gbp": 9993.08
         }
       ],
+      "pending": [],
       "halted_day": null
     }
   },
-  "updated_utc": "2026-11-28T00:16:57.962122+00:00"
+  "updated_utc": "2026-12-01T00:17:21.402332+00:00"
 }
