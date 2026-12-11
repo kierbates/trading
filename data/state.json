@@ -1,6 +1,6 @@
 {
   "created_utc": "2026-11-09T14:37:34.958792+00:00",
-  "last_bar": "2026-12-09",
+  "last_bar": "2026-12-10",
   "accounts": {
     "Conservative": {
       "cash_gbp": 10000.0,
@@ -89,6 +89,10 @@
         },
         {
           "date": "2026-12-09",
+          "value_gbp": 10000.0
+        },
+        {
+          "date": "2026-12-10",
           "value_gbp": 10000.0
         }
       ],
@@ -183,14 +187,27 @@
         {
           "date": "2026-12-09",
           "value_gbp": 10000.0
+        },
+        {
+          "date": "2026-12-10",
+          "value_gbp": 10000.0
         }
       ],
       "pending": [],
       "halted_day": null
     },
     "Aggressive": {
-      "cash_gbp": 9969.514035845332,
-      "positions": {},
+      "cash_gbp": 8906.106005311354,
+      "positions": {
+        "GLD": {
+          "qty": 4,
+          "entry": 265.78950763349434,
+          "entry_date": "2026-12-10",
+          "stop": 248.51318963731723,
+          "take": 305.65793377851844,
+          "entry_fee": 0.25
+        }
+      },
       "trades": [
         {
           "date": "2026-11-27",
@@ -227,6 +244,15 @@
           "price_gbp": 209.14636,
           "fee_gbp": 0.25,
           "realized_pnl_gbp": -23.56
+        },
+        {
+          "date": "2026-12-10",
+          "symbol": "GLD",
+          "side": "BUY",
+          "qty": 4,
+          "price_gbp": 265.78951,
+          "fee_gbp": 0.25,
+          "realized_pnl_gbp": null
         }
       ],
       "equity": [
@@ -313,16 +339,24 @@
         {
           "date": "2026-12-09",
           "value_gbp": 9969.51
+        },
+        {
+          "date": "2026-12-10",
+          "value_gbp": 9942.52
         }
       ],
       "pending": [
         {
-          "side": "buy",
+          "side": "sell",
           "symbol": "GLD"
+        },
+        {
+          "side": "buy",
+          "symbol": "TLT"
         }
       ],
       "halted_day": null
     }
   },
-  "updated_utc": "2026-12-10T00:32:59.739468+00:00"
+  "updated_utc": "2026-12-11T12:12:06.734326+00:00"
 }
