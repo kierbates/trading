@@ -1,6 +1,6 @@
 {
   "created_utc": "2026-11-09T14:37:34.958792+00:00",
-  "last_bar": "2026-12-10",
+  "last_bar": "2026-12-11",
   "accounts": {
     "Conservative": {
       "cash_gbp": 10000.0,
@@ -93,6 +93,10 @@
         },
         {
           "date": "2026-12-10",
+          "value_gbp": 10000.0
+        },
+        {
+          "date": "2026-12-11",
           "value_gbp": 10000.0
         }
       ],
@@ -191,20 +195,24 @@
         {
           "date": "2026-12-10",
           "value_gbp": 10000.0
+        },
+        {
+          "date": "2026-12-11",
+          "value_gbp": 10000.0
         }
       ],
       "pending": [],
       "halted_day": null
     },
     "Aggressive": {
-      "cash_gbp": 8906.106005311354,
+      "cash_gbp": 8757.385434104457,
       "positions": {
-        "GLD": {
-          "qty": 4,
-          "entry": 265.78950763349434,
-          "entry_date": "2026-12-10",
-          "stop": 248.51318963731723,
-          "take": 305.65793377851844,
+        "TLT": {
+          "qty": 19,
+          "entry": 63.43510779196548,
+          "entry_date": "2026-12-11",
+          "stop": 59.31182578548773,
+          "take": 72.95037396076029,
           "entry_fee": 0.25
         }
       },
@@ -251,6 +259,24 @@
           "side": "BUY",
           "qty": 4,
           "price_gbp": 265.78951,
+          "fee_gbp": 0.25,
+          "realized_pnl_gbp": null
+        },
+        {
+          "date": "2026-12-11",
+          "symbol": "GLD",
+          "side": "SELL",
+          "qty": 4,
+          "price_gbp": 264.26162,
+          "fee_gbp": 0.25,
+          "realized_pnl_gbp": -6.61
+        },
+        {
+          "date": "2026-12-11",
+          "symbol": "TLT",
+          "side": "BUY",
+          "qty": 19,
+          "price_gbp": 63.43511,
           "fee_gbp": 0.25,
           "realized_pnl_gbp": null
         }
@@ -343,20 +369,15 @@
         {
           "date": "2026-12-10",
           "value_gbp": 9942.52
-        }
-      ],
-      "pending": [
-        {
-          "side": "sell",
-          "symbol": "GLD"
         },
         {
-          "side": "buy",
-          "symbol": "TLT"
+          "date": "2026-12-11",
+          "value_gbp": 9961.18
         }
       ],
+      "pending": [],
       "halted_day": null
     }
   },
-  "updated_utc": "2026-12-11T12:12:06.734326+00:00"
+  "updated_utc": "2026-12-12T12:24:42.689176+00:00"
 }
