@@ -1,6 +1,6 @@
 {
   "created_utc": "2026-11-09T14:37:34.958792+00:00",
-  "last_bar": "2026-12-23",
+  "last_bar": "2026-12-24",
   "accounts": {
     "Conservative": {
       "cash_gbp": 10000.0,
@@ -121,6 +121,10 @@
         },
         {
           "date": "2026-12-23",
+          "value_gbp": 10000.0
+        },
+        {
+          "date": "2026-12-24",
           "value_gbp": 10000.0
         }
       ],
@@ -247,13 +251,17 @@
         {
           "date": "2026-12-23",
           "value_gbp": 10000.0
+        },
+        {
+          "date": "2026-12-24",
+          "value_gbp": 10000.0
         }
       ],
       "pending": [],
       "halted_day": null
     },
     "Aggressive": {
-      "cash_gbp": 8916.557159268015,
+      "cash_gbp": 7760.223055003815,
       "positions": {
         "QQQ": {
           "qty": 2,
@@ -261,6 +269,14 @@
           "entry_date": "2026-12-23",
           "stop": 488.3158554254697,
           "take": 600.6023890259787,
+          "entry_fee": 0.25
+        },
+        "SPY": {
+          "qty": 2,
+          "entry": 578.0420521321001,
+          "entry_date": "2026-12-24",
+          "stop": 540.4693187435137,
+          "take": 664.7483599519151,
           "entry_fee": 0.25
         }
       },
@@ -343,6 +359,15 @@
           "side": "BUY",
           "qty": 2,
           "price_gbp": 522.26295,
+          "fee_gbp": 0.25,
+          "realized_pnl_gbp": null
+        },
+        {
+          "date": "2026-12-24",
+          "symbol": "SPY",
+          "side": "BUY",
+          "qty": 2,
+          "price_gbp": 578.04205,
           "fee_gbp": 0.25,
           "realized_pnl_gbp": null
         }
@@ -463,16 +488,20 @@
         {
           "date": "2026-12-23",
           "value_gbp": 9974.97
+        },
+        {
+          "date": "2026-12-24",
+          "value_gbp": 9989.31
         }
       ],
       "pending": [
         {
           "side": "buy",
-          "symbol": "SPY"
+          "symbol": "XLE"
         }
       ],
       "halted_day": null
     }
   },
-  "updated_utc": "2026-12-24T03:34:41.163615+00:00"
+  "updated_utc": "2026-12-25T03:17:13.743412+00:00"
 }
