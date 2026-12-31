@@ -1,6 +1,6 @@
 {
   "created_utc": "2026-11-09T14:37:34.958792+00:00",
-  "last_bar": "2026-12-29",
+  "last_bar": "2026-12-30",
   "accounts": {
     "Conservative": {
       "cash_gbp": 10000.0,
@@ -133,6 +133,10 @@
         },
         {
           "date": "2026-12-29",
+          "value_gbp": 10000.0
+        },
+        {
+          "date": "2026-12-30",
           "value_gbp": 10000.0
         }
       ],
@@ -271,22 +275,18 @@
         {
           "date": "2026-12-29",
           "value_gbp": 10000.0
+        },
+        {
+          "date": "2026-12-30",
+          "value_gbp": 10000.0
         }
       ],
       "pending": [],
       "halted_day": null
     },
     "Aggressive": {
-      "cash_gbp": 6541.392083608697,
+      "cash_gbp": 7603.26918632521,
       "positions": {
-        "QQQ": {
-          "qty": 2,
-          "entry": 522.2629469791119,
-          "entry_date": "2026-12-23",
-          "stop": 488.3158554254697,
-          "take": 600.6023890259787,
-          "entry_fee": 0.25
-        },
         "SPY": {
           "qty": 2,
           "entry": 578.0420521321001,
@@ -403,6 +403,15 @@
           "price_gbp": 48.74324,
           "fee_gbp": 0.25,
           "realized_pnl_gbp": null
+        },
+        {
+          "date": "2026-12-30",
+          "symbol": "QQQ",
+          "side": "SELL",
+          "qty": 2,
+          "price_gbp": 531.06355,
+          "fee_gbp": 0.25,
+          "realized_pnl_gbp": 17.1
         }
       ],
       "equity": [
@@ -533,16 +542,20 @@
         {
           "date": "2026-12-29",
           "value_gbp": 9984.62
+        },
+        {
+          "date": "2026-12-30",
+          "value_gbp": 9979.87
         }
       ],
       "pending": [
         {
           "side": "sell",
-          "symbol": "QQQ"
+          "symbol": "SPY"
         }
       ],
       "halted_day": null
     }
   },
-  "updated_utc": "2026-12-30T03:37:21.978712+00:00"
+  "updated_utc": "2026-12-31T03:47:20.389549+00:00"
 }
